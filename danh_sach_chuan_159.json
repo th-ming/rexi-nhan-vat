@@ -1,0 +1,644 @@
+{
+ "P": [
+  {
+   "n": 1,
+   "ten": "Anh Hùng Lạc Việt"
+  },
+  {
+   "n": 2,
+   "ten": "Nữ Cung Thủ Đại Ngàn"
+  },
+  {
+   "n": 3,
+   "ten": "Hoàng Đế Đại Tướng Quân"
+  },
+  {
+   "n": 4,
+   "ten": "Lãng Khách Nón Lá Biển Đông"
+  },
+  {
+   "n": 5,
+   "ten": "Trưng Trắc"
+  },
+  {
+   "n": 6,
+   "ten": "Trưng Nhị"
+  },
+  {
+   "n": 7,
+   "ten": "Bà Triệu"
+  },
+  {
+   "n": 8,
+   "ten": "Lê Chân"
+  },
+  {
+   "n": 9,
+   "ten": "Thánh Thiên"
+  },
+  {
+   "n": 10,
+   "ten": "Thiều Hoa"
+  },
+  {
+   "n": 11,
+   "ten": "Bát Nạn"
+  },
+  {
+   "n": 12,
+   "ten": "Lê Thị Hoa"
+  },
+  {
+   "n": 13,
+   "ten": "Ngô Quyền"
+  },
+  {
+   "n": 14,
+   "ten": "Đinh Bộ Lĩnh"
+  },
+  {
+   "n": 15,
+   "ten": "Lê Hoàn"
+  },
+  {
+   "n": 16,
+   "ten": "Lý Thường Kiệt"
+  },
+  {
+   "n": 17,
+   "ten": "Trần Hưng Đạo"
+  },
+  {
+   "n": 18,
+   "ten": "Trần Quang Khải"
+  },
+  {
+   "n": 19,
+   "ten": "Trần Nhật Duật"
+  },
+  {
+   "n": 20,
+   "ten": "Trần Khánh Dư"
+  },
+  {
+   "n": 21,
+   "ten": "Trần Quốc Toản"
+  },
+  {
+   "n": 22,
+   "ten": "Phạm Ngũ Lão"
+  },
+  {
+   "n": 23,
+   "ten": "Yết Kiêu"
+  },
+  {
+   "n": 24,
+   "ten": "Dã Tượng"
+  },
+  {
+   "n": 25,
+   "ten": "Lê Lợi"
+  },
+  {
+   "n": 26,
+   "ten": "Lê Lai"
+  },
+  {
+   "n": 27,
+   "ten": "Nguyễn Chích"
+  },
+  {
+   "n": 28,
+   "ten": "Trần Nguyên Hãn"
+  },
+  {
+   "n": 29,
+   "ten": "Nguyễn Xí"
+  },
+  {
+   "n": 30,
+   "ten": "Bùi Thị Xuân"
+  },
+  {
+   "n": 31,
+   "ten": "Quang Trung / Nguyễn Huệ"
+  },
+  {
+   "n": 32,
+   "ten": "Trần Quang Diệu"
+  },
+  {
+   "n": 33,
+   "ten": "Thạch Sanh"
+  },
+  {
+   "n": 34,
+   "ten": "Thánh Gióng"
+  },
+  {
+   "n": 35,
+   "ten": "Sơn Tinh / Tản Viên"
+  },
+  {
+   "n": 36,
+   "ten": "Thủy Tinh"
+  },
+  {
+   "n": 37,
+   "ten": "Chử Đồng Tử"
+  },
+  {
+   "n": 38,
+   "ten": "Tiên Dung"
+  },
+  {
+   "n": 39,
+   "ten": "Mai An Tiêm"
+  },
+  {
+   "n": 40,
+   "ten": "Sọ Dừa"
+  },
+  {
+   "n": 41,
+   "ten": "Lý Nam Đế / Lý Bí"
+  },
+  {
+   "n": 42,
+   "ten": "Triệu Quang Phục"
+  },
+  {
+   "n": 43,
+   "ten": "Phạm Tu"
+  },
+  {
+   "n": 44,
+   "ten": "Mai Thúc Loan / Mai Hắc Đế"
+  },
+  {
+   "n": 45,
+   "ten": "Phùng Hưng / Bố Cái Đại Vương"
+  },
+  {
+   "n": 46,
+   "ten": "Phùng Hải"
+  },
+  {
+   "n": 47,
+   "ten": "Dương Đình Nghệ"
+  },
+  {
+   "n": 48,
+   "ten": "Khúc Thừa Dụ"
+  },
+  {
+   "n": 49,
+   "ten": "Lý Công Uẩn / Lý Thái Tổ"
+  },
+  {
+   "n": 50,
+   "ten": "Lý Thánh Tông"
+  },
+  {
+   "n": 51,
+   "ten": "Lý Thái Tông"
+  },
+  {
+   "n": 52,
+   "ten": "Lê Phụ Trần"
+  },
+  {
+   "n": 53,
+   "ten": "Trần Thủ Độ"
+  },
+  {
+   "n": 54,
+   "ten": "Trần Bình Trọng"
+  },
+  {
+   "n": 55,
+   "ten": "Trần Thánh Tông"
+  },
+  {
+   "n": 56,
+   "ten": "Trần Anh Tông"
+  },
+  {
+   "n": 57,
+   "ten": "Đinh Lễ"
+  },
+  {
+   "n": 58,
+   "ten": "Đinh Liệt"
+  },
+  {
+   "n": 59,
+   "ten": "Đinh Bồ"
+  },
+  {
+   "n": 60,
+   "ten": "Lưu Nhân Chú"
+  },
+  {
+   "n": 61,
+   "ten": "Lê Văn An"
+  },
+  {
+   "n": 62,
+   "ten": "Trịnh Khả"
+  },
+  {
+   "n": 63,
+   "ten": "Phạm Vấn"
+  },
+  {
+   "n": 64,
+   "ten": "Lê Khôi"
+  },
+  {
+   "n": 65,
+   "ten": "Lê Sát"
+  },
+  {
+   "n": 66,
+   "ten": "Lê Ngân"
+  },
+  {
+   "n": 67,
+   "ten": "Lê Văn Linh"
+  },
+  {
+   "n": 68,
+   "ten": "Nguyễn Nhạc"
+  },
+  {
+   "n": 69,
+   "ten": "Nguyễn Lữ"
+  },
+  {
+   "n": 70,
+   "ten": "Ngô Thì Nhậm"
+  }
+ ],
+ "N": [
+  {
+   "n": 1,
+   "ten": "Lạc Long Quân"
+  },
+  {
+   "n": 2,
+   "ten": "Mẹ Âu Cơ"
+  },
+  {
+   "n": 3,
+   "ten": "Vua Hùng"
+  },
+  {
+   "n": 4,
+   "ten": "Kinh Dương Vương"
+  },
+  {
+   "n": 5,
+   "ten": "Mỵ Nương"
+  },
+  {
+   "n": 6,
+   "ten": "Kim Quy"
+  },
+  {
+   "n": 7,
+   "ten": "Thánh Mẫu Liễu Hạnh"
+  },
+  {
+   "n": 8,
+   "ten": "Cao Sơn"
+  },
+  {
+   "n": 9,
+   "ten": "Quý Minh"
+  },
+  {
+   "n": 10,
+   "ten": "Công chúa truyện Thạch Sanh"
+  },
+  {
+   "n": 11,
+   "ten": "Thái tử Thủy Tề"
+  },
+  {
+   "n": 12,
+   "ten": "Vua Thủy Tề"
+  },
+  {
+   "n": 13,
+   "ten": "Lý Thông"
+  },
+  {
+   "n": 14,
+   "ten": "Tấm"
+  },
+  {
+   "n": 15,
+   "ten": "Cám"
+  },
+  {
+   "n": 16,
+   "ten": "Man Nương"
+  },
+  {
+   "n": 17,
+   "ten": "Trần Nhân Tông"
+  },
+  {
+   "n": 18,
+   "ten": "Nguyễn Trãi"
+  },
+  {
+   "n": 19,
+   "ten": "Chu Văn An"
+  },
+  {
+   "n": 20,
+   "ten": "Nguyễn Bỉnh Khiêm"
+  },
+  {
+   "n": 21,
+   "ten": "Tuệ Tĩnh"
+  },
+  {
+   "n": 22,
+   "ten": "Lê Hữu Trác"
+  },
+  {
+   "n": 23,
+   "ten": "Tì-ni-đa-lưu-chi"
+  },
+  {
+   "n": 24,
+   "ten": "Francisco de Pina"
+  },
+  {
+   "n": 25,
+   "ten": "Người Giữ Truyện"
+  },
+  {
+   "n": 26,
+   "ten": "Trưởng làng"
+  },
+  {
+   "n": 27,
+   "ten": "Thương nhân Hội An"
+  },
+  {
+   "n": 28,
+   "ten": "Thợ rèn Đông Sơn"
+  },
+  {
+   "n": 29,
+   "ten": "Người chèo thuyền"
+  },
+  {
+   "n": 30,
+   "ten": "Thầy thuốc làng"
+  },
+  {
+   "n": 31,
+   "ten": "Ỷ Lan"
+  },
+  {
+   "n": 32,
+   "ten": "Lý Chiêu Hoàng"
+  },
+  {
+   "n": 33,
+   "ten": "Dương Vân Nga"
+  },
+  {
+   "n": 34,
+   "ten": "Trần Thị Dung"
+  },
+  {
+   "n": 35,
+   "ten": "Trần Thái Tông"
+  },
+  {
+   "n": 36,
+   "ten": "Trần Thừa"
+  },
+  {
+   "n": 37,
+   "ten": "Trần Hưng Nhượng / Trần Quốc Tảng"
+  },
+  {
+   "n": 38,
+   "ten": "Lê Thánh Tông"
+  },
+  {
+   "n": 39,
+   "ten": "Lê Thái Tông"
+  },
+  {
+   "n": 40,
+   "ten": "Lê Nhân Tông"
+  },
+  {
+   "n": 41,
+   "ten": "Nguyễn Thị Lộ"
+  },
+  {
+   "n": 42,
+   "ten": "Ngô Sĩ Liên"
+  },
+  {
+   "n": 43,
+   "ten": "Lê Văn Hưu"
+  },
+  {
+   "n": 44,
+   "ten": "Lê Quý Đôn"
+  },
+  {
+   "n": 45,
+   "ten": "Mạc Đĩnh Chi"
+  },
+  {
+   "n": 46,
+   "ten": "Lương Thế Vinh"
+  },
+  {
+   "n": 47,
+   "ten": "Nguyễn Hiền"
+  },
+  {
+   "n": 48,
+   "ten": "Hồ Nguyên Trừng"
+  },
+  {
+   "n": 49,
+   "ten": "Hồ Quý Ly"
+  },
+  {
+   "n": 50,
+   "ten": "An Dương Vương"
+  },
+  {
+   "n": 51,
+   "ten": "Mỵ Châu"
+  },
+  {
+   "n": 52,
+   "ten": "Trọng Thủy"
+  },
+  {
+   "n": 53,
+   "ten": "Lang Liêu"
+  },
+  {
+   "n": 54,
+   "ten": "Chử Cù Vân"
+  },
+  {
+   "n": 55,
+   "ten": "Anh nông dân (cây tre trăm đốt)"
+  }
+ ],
+ "Q": [
+  {
+   "n": 1,
+   "ten": "Ngư Tinh"
+  },
+  {
+   "n": 2,
+   "ten": "Hồ Tinh"
+  },
+  {
+   "n": 3,
+   "ten": "Mộc Tinh / Xương Cuồng"
+  },
+  {
+   "n": 4,
+   "ten": "Chằn tinh"
+  },
+  {
+   "n": 5,
+   "ten": "Đại bàng tinh"
+  },
+  {
+   "n": 6,
+   "ten": "Thuồng luồng"
+  },
+  {
+   "n": 7,
+   "ten": "Ma da"
+  },
+  {
+   "n": 8,
+   "ten": "Ma trơi"
+  },
+  {
+   "n": 9,
+   "ten": "Ma trành"
+  },
+  {
+   "n": 10,
+   "ten": "Ma giấu"
+  },
+  {
+   "n": 11,
+   "ten": "Ma đói / ngạ quỷ"
+  },
+  {
+   "n": 12,
+   "ten": "Quỷ nhập tràng"
+  },
+  {
+   "n": 13,
+   "ten": "Bóng rễ lạc"
+  },
+  {
+   "n": 14,
+   "ten": "Bóng sóng lạc"
+  },
+  {
+   "n": 15,
+   "ten": "Bóng sương giả"
+  },
+  {
+   "n": 16,
+   "ten": "Bóng tro lạc"
+  },
+  {
+   "n": 17,
+   "ten": "Bóng đá lăn"
+  },
+  {
+   "n": 18,
+   "ten": "Bóng gió xoáy"
+  },
+  {
+   "n": 19,
+   "ten": "Bóng mực biển"
+  },
+  {
+   "n": 20,
+   "ten": "Bóng chuông vỡ"
+  },
+  {
+   "n": 21,
+   "ten": "Bóng giấy rách"
+  },
+  {
+   "n": 22,
+   "ten": "Kẻ Chép Sai"
+  },
+  {
+   "n": 23,
+   "ten": "Tinh con chuột"
+  },
+  {
+   "n": 24,
+   "ten": "Yêu tinh cây chổi"
+  },
+  {
+   "n": 25,
+   "ten": "Quỷ trong truyện Cây nêu ngày Tết"
+  },
+  {
+   "n": 26,
+   "ten": "Ma báo thù"
+  },
+  {
+   "n": 27,
+   "ten": "Ma mặt mâm / quỷ mặt nia"
+  },
+  {
+   "n": 28,
+   "ten": "Ma xó"
+  },
+  {
+   "n": 29,
+   "ten": "Bóng cát xoáy"
+  },
+  {
+   "n": 30,
+   "ten": "Bóng bùn đầm"
+  },
+  {
+   "n": 31,
+   "ten": "Bóng san hô"
+  },
+  {
+   "n": 32,
+   "ten": "Bóng trống méo"
+  },
+  {
+   "n": 33,
+   "ten": "Bóng sợi chỉ"
+  },
+  {
+   "n": 34,
+   "ten": "Bóng nước gương"
+  }
+ ]
+}
